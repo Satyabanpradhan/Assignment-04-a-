@@ -1,0 +1,66 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: 'helvetica';
+}
+html,
+body{
+height: 100%;
+width: 100%;
+}
+main{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    display: grid;
+    grid-template-columns: 22% 20% 9% 27% 22%;
+    grid-template-rows: 29% 26% 8% 17% 20%;
+
+    grid-template-areas: 
+    "left-top top-center1 top-center1 top-center2 right-top"
+    "left-top top-center1 top-center1 top-center2 right-top"
+    "left-buttom center center center right-top"
+    "left-buttom center center center right-buttom"
+    "left-buttom buttom-center1 buttom-center2 buttom-center2 right-buttom"
+    ;
+
+
+
+}
+.left-top{
+    background-color:rgb(29, 70, 192) ;
+    grid-area: left-top;
+}
+.left-buttom{
+    background-color:royalblue ;
+    grid-area: left-buttom;
+}
+.top-center1{
+    background-color:rosybrown ;
+    grid-area: top-center1;
+}
+.top-center2{
+    background-color:lavenderblush ;
+    grid-area: top-center2;
+}
+.center{
+    background-color:pink;
+    grid-area: center;
+}
+.right-top{
+    background-color:red ;
+    grid-area: right-top;
+}
+.right-buttom{
+    background-color:rebeccapurple;
+    grid-area: right-buttom;
+}
+.buttom-center1{
+    background-color:yellowgreen ;
+    grid-area: buttom-center1;
+}
+.buttom-center2{
+    background-color:green ;
+    grid-area: buttom-center2;
+}
